@@ -2,7 +2,7 @@
 layout:     post
 title:      beau jessup death
 subtitle:   Louis Luo
-date:       2026-10-28
+date:       2026-11-28
 author:     LuochuanAD
 header-img: img/home_blog_background.jpg
 catalog: true
@@ -15,7 +15,7 @@ Many years ago, when I was still living in China, I came across a website called
 
 Just for fun, and perhaps to feel a little more international, I paid RMB 9.98 to choose an English name through her website.
 
-That name was Louis Luo.
+That name was *Louis Luo*.
 
 I never imagined that I would still be using it all these years later.
 
