@@ -213,93 +213,39 @@ layout: default
                 col-lg-8 col-lg-offset-2
                 col-md-10 col-md-offset-1
                 sidebar-container donation-box">
-                <h5>关于作者</h5>
-                <p class="donation-intro">我是Louis,一名长期从事<strong>iOS与AI相关工程实践</strong>的工程师,也是一个正在探索产品与商业可能性的准创始人.</p>
-                <p class="donation-intro">这里的文章,更多是我在项目中用过,踩过坑,反复验证过的东西,而不是为了流量而写的“快内容”.</p>
+                <h5>About the Author</h5>
+                <p class="donation-intro">
+Hi, I'm Louis — an independent entrepreneur and indie developer focused on building products with AI.
+
+Feel free to explore and try out my products using the links below.
+
+If you run into any issues, have questions, or simply want to share feedback, don't hesitate to reach out to me via email (<strong>luochuanad@gmail.com</strong>). I'd love to hear from you!
+
+Thanks for stopping by!</p>
+                
                 
                 
                 <section class="donation-box">
-                  <h5>☕ 打赏</h5>
-
-                  <p class="donation-intro">
-                    如果这篇文章对你有帮助,欢迎请我喝一杯咖啡☕️
-                  </p >
+                  <h5>☕ Products Links</h5>
 
                   <!-- GitHub Sponsors -->
                   <a
                     class="sponsor-primary"
-                    href="https://github.com/sponsors/LuochuanAD"
+                    href=""
                     target="_blank"
                     rel="noopener"
                   >
-                    GitHub Sponsors（推荐）
+                    There is nothing now.
                   </a >
 
-                  <!-- Toggle button -->
-                  <button class="donation-toggle" onclick="toggleDonate()">
-                    其他支持方式
-                  </button>
-
-                  <!-- Hidden donation methods -->
-                  <div id="donation-methods" class="donation-methods">
-                    <div class="donation-item">
-                      <strong>PayPal</strong><br />
-                      <a href="https://www.paypal.me/你的用户名" target="_blank">
-                        https://www.paypal.me/luochuan188
-                      </a >
-                    </div>
-
-                    <div class="donation-item">
-                      <strong>PayPay</strong><br />
-                      <p>You can support my work via PayPay by searching my PayPay ID:
-                      </p >
-
-                      <p style="font-weight: bold;">
-                        PayPay ID: <code>luochuan</code>
-                      </p >
-                    </div>
-
-                    <div class="donation-item">
-                      <strong>微信支付</strong><br />
-                      
-                      <img src="/img/wechat_louis.jpg" alt="WeChat Pay QR" />
-                    </div>
-
-                    <div class="donation-item">
-                      <strong>支付宝</strong><br />
-                      <img src="/img/alipay_louis.jpg" alt="Alipay QR" />
-                    </div>
-                  </div>
-                
-                    <p class="donation-intro">你的支持会让我有更多时间,把真实项目中的经验持续整理和分享出来.</p>
-                    <p class="donation-intro">不打赏也完全没关系,感谢你读到这里.</p>
                 </section>
-                <!-- Friends Blog -->
-                {% if site.friends %}
-                <hr>
-                <h5>联系与合作</h5>
-                <p class="donation-intro"><strong>如果你:</strong></p>
-                <p class="donation-intro">· 正在做iOS App / AI / 自动化相关的项目</p>
-                <p class="donation-intro">· 对技术选型、架构设计、产品落地有困惑</p>
-                <p class="donation-intro">· 或希望进行技术交流、合作探讨</p>
-                <p class="donation-intro"><strong>欢迎通过以下邮箱联系我:</strong></p>
-                <ul class="list-inline">
-                    
-                        <li><p>luochuanad@gmail.com</p></li>
-                    
-                </ul>
-                {% endif %}
+                
             </div>
         </div>
     </div>
 </article>
 
-<script>
-  function toggleDonate() {
-    const el = document.getElementById("donation-methods");
-    el.style.display = el.style.display === "block" ? "none" : "block";
-  }
-</script>
+
 {% if site.disqus_username %}
 <!-- disqus 公共JS代码 start (一个网页只需插入一次) -->
 <script type="text/javascript">
